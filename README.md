@@ -1,6 +1,5 @@
 # Cirvee_Gadget_Hub_Sales_Analysis
 End-to-end Excel project analyzing customer behavior and segmentation
-The README is the first thing anyone reads. A project without a README is incomplete.
 # Customer Segmentation & Behavior Analysis (Excel)
 
 ## Project Overview
